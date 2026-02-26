@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">奶奶助手</string>
+    <string name="tap_to_speak">按住说话</string>
+    <string name="answer_call">接听</string>
+    <string name="reject_call">挂断</string>
+    <string name="incoming_call">来电</string>
+    <string name="say_answer">说「接听」接听电话</string>
+    <string name="accessibility_service_desc">用于在微信中通过语音帮您找到联系人并发起语音通话，仅在本应用使用。</string>
+</resources>

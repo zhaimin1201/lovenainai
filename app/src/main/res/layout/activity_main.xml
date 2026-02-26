@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/main_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="点击下方按钮，说出要打电话的人名或「打开微信」"
+        android:textColor="#1565C0"
+        android:textSize="18px"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/main_btn_speak"
+        android:layout_width="240px"
+        android:layout_height="240px"
+        android:layout_marginTop="32px"
+        android:backgroundTint="#2196F3"
+        android:text="@string/tap_to_speak"
+        android:textSize="20px" />
+
+    <TextView
+        android:id="@+id/main_partial"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16px"
+        android:gravity="center"
+        android:textColor="#757575"
+        android:textSize="16px"
+        android:visibility="gone" />
+</LinearLayout>
